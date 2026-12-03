@@ -35,9 +35,19 @@ bool isTriangleInside(Point t1[3], Point t2[3]) {
     return true;
 }
 
+void f(const int &x) {
+    x = 5;
+}
+
 int main() {
     system("chcp 65001 > nul");
     
+    int y = 1;
+    f(y);
+    
+    cout << "y = " << y << endl;
+
+
     Point t1[3], t2[3];
 
     cout << "Введіть координати 3 вершин першого трикутника (x y):\n";
